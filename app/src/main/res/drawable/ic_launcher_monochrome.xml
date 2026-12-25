@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Single-color shield outline + exclamation beacon for Android 13–15 Themed Icons -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M54,22 L78,31 L78,53 C78,68 67.5,80.5 54,86 C40.5,80.5 30,68 30,53 L30,31 Z M54,28.5 L36.5,35 L36.5,52.5 C36.5,64 44.3,73.9 54,78.5 C63.7,73.9 71.5,64 71.5,52.5 L71.5,35 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M51,38 L57,38 L56.2,59 L51.8,59 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M54,63.5 A3.5,3.5 0 1,0 54,70.5 A3.5,3.5 0 1,0 54,63.5 Z" />
+</vector>

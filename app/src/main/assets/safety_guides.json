@@ -1,0 +1,520 @@
+[
+  {
+    "id": "guide_earthquake",
+    "hazard": "earthquake",
+    "title": "Earthquake Safety & Response",
+    "titleMm": "ငလျင်ဘေးအန္တရာယ် ကာကွယ်ရေးနှင့် တုံ့ပြန်ဆောင်ရွက်မှု",
+    "before": [
+      "Anchor tall shelves, gas cylinders, and water heaters securely.",
+      "Identify safe spots under sturdy tables and away from windows.",
+      "Keep an emergency go-bag and shoes near your bed."
+    ],
+    "beforeMm": [
+      "မြင့်သော ဗီရိုများ၊ ဂတ်စ်အိုးများနှင့် ရေပူစက်များကို နံရံတွင် ခိုင်မြဲစွာ ချည်နှောင်ထားပါ။",
+      "ပြတင်းပေါက်များနှင့် ဝေးပြီး ခိုင်ခံ့သော စားပွဲအောက်ကဲ့သို့ လုံခြုံသည့်နေရာများကို ကြိုတင်သတ်မှတ်ထားပါ။",
+      "အရေးပေါ်အိတ်နှင့် ဖိနပ်ကို အိပ်ရာအနီးတွင် အဆင်သင့်ထားရှိပါ။"
+    ],
+    "during": [
+      "DROP to your hands and knees, COVER your head and neck, and HOLD ON.",
+      "Do not run outdoors while shaking is active; stay away from glass and power lines.",
+      "If outdoors, move to an open area away from buildings and trees."
+    ],
+    "duringMm": [
+      "မြေပြင်ပေါ်သို့ ဝပ်ချပါ၊ ဦးခေါင်းနှင့် လည်ပင်းကို လက်ဖြင့်ကာကွယ်ပါ၊ ခိုင်ခံ့ရာကို ကိုင်ထားပါ။",
+      "ငလျင်လှုပ်နေစဉ် အပြင်သို့ ပြေးမထွက်ပါနှင့်၊ မှန်များနှင့် လျှပ်စစ်ကြိုးများမှ ဝေးဝေးနေပါ။",
+      "အပြင်ဘက်တွင်ရှိပါက အဆောက်အအုံများနှင့် သစ်ပင်များနှင့် ဝေးသော ကွင်းပြင်သို့ ရွှေ့ပါ။"
+    ],
+    "after": [
+      "Expect aftershocks and evacuate damaged structures calmly via stairs.",
+      "Check for gas leaks and shut off main valves if you smell gas.",
+      "Listen to official updates and avoid spreading unverified rumors."
+    ],
+    "afterMm": [
+      "နောက်ဆက်တွဲ ငလျင်များ ဖြစ်ပေါ်နိုင်သဖြင့် ပျက်စီးနေသော အဆောက်အအုံမှ လှေကားဖြင့် တည်ငြိမ်စွာ ထွက်ခွာပါ။",
+      "ဂတ်စ်ယိုစိမ့်မှု ရှိမရှိ စစ်ဆေးပြီး အနံ့ရပါက ပင်မခလုတ်ကို ပိတ်ပါ။",
+      "တရားဝင် သတင်းထုတ်ပြန်ချက်များကို နားထောင်ပြီး အတည်မပြုရသေးသော ကောလာဟလများကို ရှောင်ကြဉ်ပါ။"
+    ],
+    "supplies": [
+      "Drinking water (3 days)",
+      "First-aid kit",
+      "Flashlight & spare batteries",
+      "Whistle",
+      "Copies of NRC & cash"
+    ],
+    "suppliesMm": [
+      "သောက်သုံးရေ (၃ ရက်စာ)",
+      "ရှေးဦးသူနာပြုဆေးအိတ်",
+      "ဓာတ်မီးနှင့် ဘက်ထရီအပို",
+      "အချက်ပေး ဝီစီ",
+      "မှတ်ပုံတင်မိတ္တူနှင့် ငွေသား"
+    ],
+    "evacuationGuidance": "Use stairs, never elevators. Assemble in designated open fields or community evacuation grounds.",
+    "evacuationGuidanceMm": "ဓာတ်လှေကား လုံးဝမသုံးဘဲ လှေကားကိုသာ အသုံးပြုပါ။ သတ်မှတ်ထားသော ကွင်းပြင် သို့မဟုတ် စုရပ်နေရာသို့ သွားရောက်ပါ။",
+    "warnings": "Stay clear of cracked masonry walls, hanging wires, and coastal areas if strong shaking lasts over 20 seconds.",
+    "warningsMm": "အက်ကွဲနေသော အုတ်နံရံများ၊ ပြုတ်ကျနိုင်သော လျှပ်စစ်ကြိုးများမှ ဝေးဝေးနေပါ။ ကမ်းရိုးတန်းဒေသဖြစ်ပါက စက္ကန့် ၂၀ ကျော် ပြင်းထန်စွာလှုပ်လျှင် ကုန်းမြင့်သို့ တက်ပါ။",
+    "sourceType": "general_educational",
+    "sourceNote": "Aligned with international Drop-Cover-Hold civil preparedness standards (general educational guidance).",
+    "updatedAt": "2026-11-19T00:00:00.000Z"
+  },
+  {
+    "id": "guide_flood",
+    "hazard": "flood",
+    "title": "Flood & Flash Flood Preparedness",
+    "titleMm": "ရေကြီးရေလျှံမှုနှင့် ရုတ်တရက်ရေတက်ခြင်း ကာကွယ်ရေး",
+    "before": [
+      "Keep important documents and electronics in waterproof bags on high shelves.",
+      "Know the elevation of your home and the nearest high-ground shelter.",
+      "Clear household drains and prepare sandbags where needed."
+    ],
+    "beforeMm": [
+      "အရေးကြီးစာရွက်စာတမ်းများနှင့် လျှပ်စစ်ပစ္စည်းများကို ရေလုံအိတ်ဖြင့် မြင့်သောနေရာတွင် သိမ်းဆည်းပါ။",
+      "မိမိနေအိမ်၏ အမြင့်နှင့် အနီးဆုံး ကုန်းမြင့်ကယ်ဆယ်ရေးစခန်းကို ကြိုတင်သိရှိထားပါ။",
+      "ရေမြောင်းများကို ရှင်းလင်းထားပြီး လိုအပ်ပါက သဲအိတ်များ ပြင်ဆင်ထားပါ။"
+    ],
+    "during": [
+      "Move immediately to higher ground when water rises or evacuation is ordered.",
+      "Never walk, swim, or drive through moving floodwaters.",
+      "Disconnect electricity at the main breaker if water approaches outlets."
+    ],
+    "duringMm": [
+      "ရေတက်လာပါက သို့မဟုတ် ရွှေ့ပြောင်းရန် သတိပေးချက်ရပါက ကုန်းမြင့်သို့ ချက်ချင်းရွှေ့ပြောင်းပါ။",
+      "စီးဆင်းနေသော ရေထဲတွင် လမ်းလျှောက်ခြင်း၊ ရေကူးခြင်း သို့မဟုတ် ယာဉ်မောင်းနှင်ခြင်း မပြုပါနှင့်။",
+      "လျှပ်စစ်ပလပ်ပေါက်များအနီးသို့ ရေရောက်ရှိလာပါက ပင်မမိန်းခလုတ်ကို ပိတ်ပါ။"
+    ],
+    "after": [
+      "Boil or purify drinking water until local water safety is confirmed.",
+      "Watch out for snakes, damaged bridges, and contaminated mud.",
+      "Dry and disinfect wet living areas to prevent waterborne disease."
+    ],
+    "afterMm": [
+      "ရေသန့်ရှင်းမှု စိတ်ချရကြောင်း အတည်မပြုမီအထိ သောက်ရေကို ကျိုချက်၍ သောက်သုံးပါ။",
+      "မြွေနှင့် အဆိပ်ရှိသတ္တဝါများ၊ ပျက်စီးနေသော တံတားများနှင့် ရွှံ့နွံများကို သတိထားပါ။",
+      "ရေကြောင့်ဖြစ်သော ရောဂါများ ကာကွယ်ရန် စိုစွတ်နေသော နေရာများကို ခြောက်သွေ့သန့်စင်အောင် ပြုလုပ်ပါ။"
+    ],
+    "supplies": [
+      "Waterproof pouch",
+      "Oral rehydration salts (ORS)",
+      "Clean water & dry rations",
+      "Rubber boots & rope",
+      "Power bank"
+    ],
+    "suppliesMm": [
+      "ရေလုံအိတ်",
+      "ဓာတ်ဆားထုပ်",
+      "သန့်ရှင်းသောရေနှင့် ခြောက်သွေ့အစားအစာ",
+      "ရေစိုခံဖိနပ်နှင့် ကြိုး",
+      "ပါဝါဘဏ်"
+    ],
+    "evacuationGuidance": "Evacuate before roads flood. Follow local rescue personnel routes to elevated schools, monasteries, or shelters.",
+    "evacuationGuidanceMm": "လမ်းများ ရေမမြုပ်မီ ကြိုတင်ရွှေ့ပြောင်းပါ။ ကယ်ဆယ်ရေးအဖွဲ့များ ညွှန်ကြားသည့် ကုန်းမြင့်ရှိ စာသင်ကျောင်း၊ ဘုန်းတော်ကြီးကျောင်း သို့မဟုတ် ခိုလှုံရာစခန်းများသို့ သွားပါ။",
+    "warnings": "Just 15 cm of fast-moving water can knock an adult off their feet; 30 cm can carry away most vehicles.",
+    "warningsMm": "အမြန်စီးဆင်းနေသော ရေအနက် ၆ လက်မခန့်သည်ပင် လူကြီးတစ်ဦးကို လဲကျစေနိုင်ပြီး ၁ ပေခန့်သည် မော်တော်ယာဉ်ကို မျောပါစေနိုင်သည်။",
+    "sourceType": "general_educational",
+    "sourceNote": "Standard civil flood safety protocol for monsoon and riverine communities.",
+    "updatedAt": "2026-11-19T00:00:00.000Z"
+  },
+  {
+    "id": "guide_cyclone",
+    "hazard": "cyclone",
+    "title": "Cyclone & Storm Surge Safety",
+    "titleMm": "ဆိုင်ကလုန်းမုန်တိုင်းနှင့် ဒီရေလှိုင်း အန္တရာယ်ကာကွယ်ရေး",
+    "before": [
+      "Reinforce roof sheets, shutters, and trim loose tree branches near your home.",
+      "Store at least 3–5 days of clean drinking water and ready-to-eat food.",
+      "Charge all phones and backup batteries before power lines fail."
+    ],
+    "beforeMm": [
+      "အိမ်ခေါင်မိုးသွပ်ပြားများနှင့် ပြတင်းတံခါးများကို ခိုင်ခံ့အောင်ပြုလုပ်ပြီး နေအိမ်အနီးရှိ သစ်ကိုင်းခြောက်များကို ခုတ်ထွင်ပါ။",
+      "အနည်းဆုံး ၃-၅ ရက်စာ သောက်သုံးရေနှင့် ချက်ပြုတ်ရန်မလိုသော အစားအစာများ စုဆောင်းထားပါ။",
+      "လျှပ်စစ်မီးမပြတ်တောက်မီ ဖုန်းနှင့် ပါဝါဘဏ်များကို အားအပြည့်သွင်းထားပါ။"
+    ],
+    "during": [
+      "Evacuate coastal or low-lying delta zones early before storm surge arrives.",
+      "Stay inside a reinforced interior room away from windows during peak winds.",
+      "Do not go outside during the calm \"eye\" of the storm; winds will reverse violently."
+    ],
+    "duringMm": [
+      "ဒီရေလှိုင်းမရောက်မီ ကမ်းရိုးတန်းနှင့် မြေနိမ့်ပိုင်းဒေသများမှ ကြိုတင်ရွှေ့ပြောင်းပါ။",
+      "လေပြင်းတိုက်ခတ်နေစဉ် ပြတင်းပေါက်များနှင့် ဝေးသော အိမ်အတွင်းခန်း၌ နေထိုင်ပါ။",
+      "မုန်တိုင်းမျက်စိဖြတ်သန်းစဉ် ခေတ္တလေငြိမ်သွားသော်လည်း အပြင်သို့ မထွက်ပါနှင့်၊ လေပြင်းပြန်လည်တိုက်ခတ်နိုင်ပါသည်။"
+    ],
+    "after": [
+      "Avoid downed power lines, flooded streets, and weakened structures.",
+      "Use flashlights instead of open-flame candles to prevent fire hazards.",
+      "Check on elderly neighbors and report trapped persons to local responders."
+    ],
+    "afterMm": [
+      "ပြတ်ကျနေသော လျှပ်စစ်ကြိုးများ၊ ရေလွှမ်းလမ်းများနှင့် ယိုင်နဲ့နေသော အဆောက်အအုံများကို ရှောင်ရှားပါ။",
+      "မီးဘေးအန္တရာယ်ကာကွယ်ရန် ဖယောင်းတိုင်အစား ဓာတ်မီးကိုသာ အသုံးပြုပါ။",
+      "သက်ကြီးရွယ်အို အိမ်နီးချင်းများကို ကြည့်ရှုကူညီပြီး ပိတ်မိနေသူများရှိပါက ကယ်ဆယ်ရေးသို့ အကြောင်းကြားပါ။"
+    ],
+    "supplies": [
+      "3–5 days water & food",
+      "Tarpaulin / heavy plastic sheet",
+      "Battery radio",
+      "First-aid kit",
+      "Waterproof torch"
+    ],
+    "suppliesMm": [
+      "၃-၅ ရက်စာ ရေနှင့်အစားအစာ",
+      "မိုးကာစ / ပလတ်စတစ်စအထူ",
+      "ဘက်ထရီသုံး ရေဒီယို",
+      "ဆေးသေတ္တာ",
+      "ရေစိုခံ ဓာတ်မီး"
+    ],
+    "evacuationGuidance": "Move inland to reinforced cyclone shelters at least 6–12 hours prior to projected landfall.",
+    "evacuationGuidanceMm": "မုန်တိုင်းကုန်းတွင်းသို့ မဝင်ရောက်မီ အနည်းဆုံး ၆ နာရီမှ ၁၂ နာရီအလိုတွင် ခိုင်ခံ့သော မုန်တိုင်းခိုလှုံရေးစခန်းများသို့ ရွှေ့ပြောင်းပါ။",
+    "warnings": "Storm surge combined with high tide is the deadliest cyclone hazard in coastal Rakhine, Ayeyarwady, Yangon, Mon, and Tanintharyi.",
+    "warningsMm": "ဒီရေတက်ချိန်နှင့် တိုက်ဆိုင်သော မုန်တိုင်းဒီရေလှိုင်းသည် ကမ်းရိုးတန်းနှင့် မြစ်ဝကျွန်းပေါ်ဒေသများအတွက် အသက်အန္တရာယ် အများဆုံးဖြစ်သည်။",
+    "sourceType": "general_educational",
+    "sourceNote": "Tropical cyclone preparedness guidance for Myanmar coastal and delta areas.",
+    "updatedAt": "2026-11-19T00:00:00.000Z"
+  },
+  {
+    "id": "guide_tsunami",
+    "hazard": "tsunami",
+    "title": "Tsunami Evacuation & Coastal Safety",
+    "titleMm": "ဆူနာမီ ရေလှိုင်းကြီး အန္တရာယ် ကာကွယ်ရေး",
+    "before": [
+      "Learn coastal evacuation routes leading to ground at least 30 meters above sea level or 3 km inland.",
+      "Recognize natural warnings: strong coastal earthquake or sudden sea recession."
+    ],
+    "beforeMm": [
+      "ပင်လယ်ရေမျက်နှာပြင်အထက် မီတာ ၃၀ (ပေ ၁၀၀) သို့မဟုတ် ကုန်းတွင်းပိုင်း ၃ ကီလိုမီတာသို့ သွားရာလမ်းကြောင်းများကို ကြိုတင်လေ့လာထားပါ။",
+      "သဘာဝသတိပေးလက္ခဏာများ (ပြင်းထန်သော ငလျင်လှုပ်ခြင်း သို့မဟုတ် ပင်လယ်ရေ ရုတ်တရက် ဆုတ်ခွာသွားခြင်း) ကို မှတ်သားထားပါ။"
+    ],
+    "during": [
+      "Do NOT wait for an official siren if the ground shakes strongly at the coast—move to high ground immediately on foot.",
+      "Evacuate on foot if roads are congested; leave belongings behind."
+    ],
+    "duringMm": [
+      "ကမ်းရိုးတန်းတွင် ပြင်းထန်သောငလျင်လှုပ်ပါက တရားဝင်ဥသြဆွဲသံကို စောင့်မနေဘဲ ကုန်းမြင့်သို့ ချက်ချင်း ခြေလျင်ထွက်ခွာပါ။",
+      "လမ်းပိတ်ဆို့နေပါက ပစ္စည်းများကိုထားခဲ့ပြီး ခြေလျင်ဖြင့် ကုန်းမြင့်သို့ တက်ပါ။"
+    ],
+    "after": [
+      "Never return to the beach after the first wave; tsunamis arrive as multiple waves over several hours.",
+      "Wait for an official ALL CLEAR message before descending from high ground."
+    ],
+    "afterMm": [
+      "ပထမလှိုင်းပြီးနောက် ကမ်းခြေသို့ ပြန်မဆင်းပါနှင့်။ ဆူနာမီလှိုင်းများသည် နာရီပေါင်းများစွာကြာအောင် အကြိမ်ကြိမ် ရိုက်ခတ်နိုင်ပါသည်။",
+      "တရားဝင် အန္တရာယ်ကင်းရှင်းကြောင်း (ALL CLEAR) ကြေညာချက်ရမှသာ ကုန်းမြင့်မှ ပြန်ဆင်းပါ။"
+    ],
+    "supplies": [
+      "Lightweight go-bag",
+      "Walking shoes",
+      "Water bottle",
+      "Whistle"
+    ],
+    "suppliesMm": [
+      "ပေါ့ပါးသော အရေးပေါ်အိတ်",
+      "လမ်းလျှောက်ဖိနပ်",
+      "သောက်ရေဘူး",
+      "ဝီစီ"
+    ],
+    "evacuationGuidance": "Head inland and uphill immediately. If flat terrain prevents moving inland, climb to upper floors (4th floor+) of a reinforced concrete building.",
+    "evacuationGuidanceMm": "ကုန်းတွင်းနှင့် တောင်ကုန်းများဆီသို့ ချက်ချင်းတက်ပါ။ မြေပြန့်ဖြစ်နေပါက ခိုင်ခံ့သော ကွန်ကရစ်အဆောက်အအုံ၏ အနည်းဆုံး ၄ ထပ်အထက်သို့ တက်ရောက်ခိုလှုံပါ။",
+    "warnings": "The first wave is rarely the largest. Stay on high ground until authorities confirm safety.",
+    "warningsMm": "ပထမဦးဆုံးရိုက်ခတ်သော လှိုင်းသည် အကြီးဆုံးမဟုတ်တတ်ပါ။ အာဏာပိုင်များက အတည်မပြုမီ ကုန်းမြင့်တွင် ဆက်လက်နေထိုင်ပါ။",
+    "sourceType": "general_educational",
+    "sourceNote": "Indian Ocean / Andaman Sea coastal tsunami preparedness standard.",
+    "updatedAt": "2026-11-19T00:00:00.000Z"
+  },
+  {
+    "id": "guide_fire",
+    "hazard": "fire",
+    "title": "Urban & Household Fire Safety",
+    "titleMm": "မီးဘေးအန္တရာယ် ကာကွယ်ရေးနှင့် အရေးပေါ်လွတ်မြောက်ရေး",
+    "before": [
+      "Inspect electrical wiring, extension cords, and cooking gas hoses regularly.",
+      "Keep clear exit hallways and know two ways out of every room.",
+      "Store candles, mosquito coils, and matches safely away from curtains."
+    ],
+    "beforeMm": [
+      "လျှပ်စစ်ဝါယာကြိုးများ၊ ပလပ်ခုံများနှင့် ဂတ်စ်ပိုက်များကို ပုံမှန်စစ်ဆေးပါ။",
+      "အိမ်ထွက်ပေါက်လမ်းကြောင်းများကို ပိတ်ဆို့မထားဘဲ ထွက်ပေါက်နှစ်ခု ကြိုတင်စီစဉ်ထားပါ။",
+      "ဖယောင်းတိုင်၊ ခြင်ဆေးခွေနှင့် မီးခြစ်များကို လိုက်ကာနှင့် မီးလောင်လွယ်ပစ္စည်းများနှင့် ဝေးရာတွင်ထားပါ။"
+    ],
+    "during": [
+      "Alert others loudly (\"FIRE!\") and evacuate immediately; never stop to gather valuables.",
+      "Crawl low under smoke where air is cleaner, covering nose/mouth with a damp cloth.",
+      "Feel closed doors with the back of your hand before opening; if hot, use another exit."
+    ],
+    "duringMm": [
+      "အခြားသူများသိရှိစေရန် အော်ဟစ်သတိပေးပြီး ပစ္စည်းများမယူဘဲ ချက်ချင်းအပြင်ထွက်ပါ။",
+      "မီးခိုးများအောက်တွင် ကြမ်းပြင်နားကပ်၍ တွားသွားထွက်ခွာပြီး ရေစိုအဝတ်ဖြင့် နှာခေါင်းနှင့်ပါးစပ်ကို အုပ်ထားပါ။",
+      "တံခါးမဖွင့်မီ လက်ဖမိုးဖြင့် ပူမပူစမ်းကြည့်ပါ။ ပူနေပါက မဖွင့်ဘဲ အခြားထွက်ပေါက်ကို သုံးပါ။"
+    ],
+    "after": [
+      "Call Fire Services (199) from a safe distance outside the building.",
+      "Do not re-enter a burned structure until fire officers declare it safe."
+    ],
+    "afterMm": [
+      "လုံခြုံသော အပြင်ဘက်နေရာမှနေ၍ မီးသတ်တပ်ဖွဲ့ (၁၉၉) သို့ အကြောင်းကြားပါ။",
+      "မီးသတ်တပ်ဖွဲ့မှ လုံခြုံစိတ်ချရကြောင်း အတည်မပြုမီအထိ မီးလောင်ထားသော အဆောက်အအုံထဲသို့ ပြန်မဝင်ပါနှင့်။"
+    ],
+    "supplies": [
+      "ABC Fire extinguisher",
+      "Smoke alarm",
+      "Cotton cloth for smoke protection",
+      "Emergency whistle"
+    ],
+    "suppliesMm": [
+      "ABC မီးသတ်ဆေးဘူး",
+      "မီးခိုးအာရုံခံကိရိယာ",
+      "မီးခိုးကာ ချည်ထည်အဝတ်",
+      "အချက်ပေး ဝီစီ"
+    ],
+    "evacuationGuidance": "Leave immediately, close doors behind you to slow fire spread, and gather at an open street corner.",
+    "evacuationGuidanceMm": "ချက်ချင်းထွက်ခွာပြီး မီးမပြန့်ပွားစေရန် နောက်မှတံခါးများကို ပိတ်ခဲ့ပါ။ လွတ်ကင်းသော လမ်းမကျယ်တွင် စုရပ်ထားပါ။",
+    "warnings": "Never use water on grease/oil fires or live electrical fires.",
+    "warningsMm": "ဆီမီးလောင်မှုနှင့် လျှပ်စစ်မီးလောင်မှုများတွင် ရေဖြင့် လုံးဝမငြှိမ်းသတ်ပါနှင့်။",
+    "sourceType": "general_educational",
+    "sourceNote": "Includes Myanmar public Fire Services emergency short code 199.",
+    "updatedAt": "2026-11-19T00:00:00.000Z"
+  },
+  {
+    "id": "guide_landslide",
+    "hazard": "landslide",
+    "title": "Landslide & Mudslide Safety",
+    "titleMm": "မြေပြိုမှုနှင့် ရွှံ့နွံစီးဆင်းမှု အန္တရာယ်ကာကွယ်ရေး",
+    "before": [
+      "Watch for hillside cracks, leaning trees, or sudden muddy springs during heavy monsoon rain.",
+      "Maintain drainage channels on sloped properties."
+    ],
+    "beforeMm": [
+      "မိုးသည်းထန်စွာရွာသွန်းချိန်တွင် တောင်စောင်းအက်ကြောင်းများ၊ စောင်းနေသောသစ်ပင်များနှင့် ရွှံ့ရေစိမ့်ထွက်မှုများကို သတိပြုစောင့်ကြည့်ပါ။",
+      "ကုန်းစောင်းနေအိမ်များတွင် ရေဆင်းမြောင်းများကို ပုံမှန်ရှင်းလင်းထားပါ။"
+    ],
+    "during": [
+      "If you hear rumbling sounds or cracking trees, evacuate uphill or perpendicular to the slide path immediately.",
+      "Curl into a tight ball and protect your head if escape is impossible."
+    ],
+    "duringMm": [
+      "မြေပြိုသံ သို့မဟုတ် သစ်ပင်ကျိုးသံများ ကြားရပါက မြေပြိုလမ်းကြောင်း၏ ဘေးတိုက် သို့မဟုတ် ကုန်းမြင့်သို့ ချက်ချင်းပြေးထွက်ပါ။",
+      "ထွက်ပြေးရန် မဖြစ်နိုင်ပါက ခန္ဓာကိုယ်ကို ကျုံ့ပြီး ဦးခေါင်းကို လက်ဖြင့်အုပ်၍ ကာကွယ်ပါ။"
+    ],
+    "after": [
+      "Stay away from the slide area; secondary slides often follow heavy rainfall.",
+      "Watch for blocked streams that could breach and cause flash flooding."
+    ],
+    "afterMm": [
+      "မြေပြိုထားသော နေရာအနီးသို့ မသွားပါနှင့်။ နောက်ထပ် မြေပြိုမှုများ ဆက်လက်ဖြစ်ပွားနိုင်ပါသည်။",
+      "မြေပြိုမှုကြောင့် ပိတ်ဆို့သွားသော ချောင်းမြောင်းများ ရုတ်တရက် ပေါက်ထွက်ရေကြီးနိုင်သည်ကို သတိပြုပါ။"
+    ],
+    "supplies": [
+      "Torchlight",
+      "Whistle",
+      "First-aid kit",
+      "Sturdy boots"
+    ],
+    "suppliesMm": [
+      "ဓာတ်မီး",
+      "ဝီစီ",
+      "ရှေးဦးသူနာပြုအိတ်",
+      "ခိုင်ခံ့သော ဖိနပ်"
+    ],
+    "evacuationGuidance": "Evacuate hillside homes early during continuous 24-hour heavy rainfall alerts.",
+    "evacuationGuidanceMm": "၂၄ နာရီ ဆက်တိုက် မိုးသည်းထန်စွာ ရွာသွန်းမှု သတိပေးချက်ထုတ်ပြန်ချိန်တွင် တောင်စောင်းနေအိမ်များမှ ကြိုတင်ရွှေ့ပြောင်းပါ။",
+    "warnings": "Mountainous states (Chin, Shan, Kachin, Kayin, Kayah, Mon, Tanintharyi) face heightened landslide risk in monsoon season.",
+    "warningsMm": "မိုးရာသီတွင် တောင်ပေါ်နှင့် တောင်စောင်းဒေသများ၌ မြေပြိုနိုင်ခြေ အထူးမြင့်မားပါသည်။",
+    "sourceType": "general_educational",
+    "sourceNote": "General hillside and monsoon landslide readiness guidance.",
+    "updatedAt": "2026-11-19T00:00:00.000Z"
+  },
+  {
+    "id": "guide_heatwave",
+    "hazard": "heatwave",
+    "title": "Extreme Heat & Heatstroke Prevention",
+    "titleMm": "အပူလှိုင်းနှင့် အပူရှပ်ခြင်း ကာကွယ်ရေး",
+    "before": [
+      "Shade west-facing windows and stock oral rehydration packets (ORS) and clean water.",
+      "Identify cool community spaces for elderly family members and infants."
+    ],
+    "beforeMm": [
+      "နေပူကျသော ပြတင်းပေါက်များကို အကာအရံပြုလုပ်ပြီး ဓာတ်ဆားထုပ်နှင့် သောက်ရေများ အဆင်သင့်ထားပါ။",
+      "သက်ကြီးရွယ်အိုများနှင့် ကလေးငယ်များအတွက် အေးမြသော နားခိုရာနေရာ ကြိုတင်စီစဉ်ထားပါ။"
+    ],
+    "during": [
+      "Avoid outdoor labor or travel between 11:00 AM and 4:00 PM.",
+      "Drink water regularly even before feeling thirsty; wear loose, light cotton clothing.",
+      "Cool anyone showing dizziness, confusion, or hot dry skin immediately with wet cloths and shade."
+    ],
+    "duringMm": [
+      "နံနက် ၁၁ နာရီမှ ညနေ ၄ နာရီအတွင်း နေပူထဲတွင် အလုပ်လုပ်ခြင်းနှင့် ခရီးသွားခြင်းကို ရှောင်ကြဉ်ပါ။",
+      "ရေမဆာမီကပင် ရေမကြာခဏသောက်ပြီး ပေါ့ပါးချောင်ချိသော ချည်ထည်အဝတ်အစား ဝတ်ဆင်ပါ။",
+      "မူးဝေခြင်း၊ စိတ်ရှုပ်ထွေးခြင်း သို့မဟုတ် အရေပြားခြောက်သွေ့ပူပြင်းခြင်း ဖြစ်ပေါ်ပါက အရိပ်ရနေရာသို့ရွှေ့၍ ရေစိုအဝတ်ဖြင့် ချက်ချင်းအပူလျှော့ပါ။"
+    ],
+    "after": [
+      "Monitor vulnerable elderly and chronic-illness patients through the evening.",
+      "Seek medical attention immediately if someone faints or stops sweating."
+    ],
+    "afterMm": [
+      "ညနေပိုင်းအထိ သက်ကြီးရွယ်အိုများနှင့် နာတာရှည်ရောဂါရှိသူများကို ဆက်လက်စောင့်ကြည့်ပါ။",
+      "သတိလစ်ခြင်း သို့မဟုတ် ချွေးမထွက်ဘဲ ကိုယ်ပူချိန်တက်ခြင်းဖြစ်ပါက ဆေးရုံ/ဆေးခန်းသို့ ချက်ချင်းပို့ဆောင်ပါ။"
+    ],
+    "supplies": [
+      "Oral rehydration salts (ORS)",
+      "Clean water",
+      "Cotton cloth / wet towel",
+      "Wide-brimmed hat / umbrella"
+    ],
+    "suppliesMm": [
+      "ဓာတ်ဆားထုပ်",
+      "သောက်သုံးရေ",
+      "ရေပတ်တိုက်ရန် ချည်ထည်ပဝါ",
+      "ဦးထုပ် / ထီး"
+    ],
+    "evacuationGuidance": "Move heatstroke patients to cool shaded clinics or air-ventilated community halls immediately.",
+    "evacuationGuidanceMm": "အပူရှပ်လက္ခဏာပြသူများကို အေးမြသော ဆေးခန်း သို့မဟုတ် လေဝင်လေထွက်ကောင်းသော ခန်းမသို့ ချက်ချင်းပို့ဆောင်ပါ။",
+    "warnings": "Never leave children, elderly persons, or pets inside parked vehicles even for a few minutes.",
+    "warningsMm": "ရပ်ထားသော ကားအတွင်း၌ ကလေးငယ်များနှင့် သက်ကြီးရွယ်အိုများကို မိနစ်အနည်းငယ်မျှပင် လုံးဝမထားခဲ့ပါနှင့်။",
+    "sourceType": "general_educational",
+    "sourceNote": "Dry-zone and pre-monsoon extreme heat public health guidance.",
+    "updatedAt": "2026-11-19T00:00:00.000Z"
+  },
+  {
+    "id": "guide_storm",
+    "hazard": "storm",
+    "title": "Severe Thunderstorm & Lightning Safety",
+    "titleMm": "မိုးကြိုးမုန်တိုင်းနှင့် လေပြင်းတိုက်ခတ်မှု ကာကွယ်ရေး",
+    "before": [
+      "Secure outdoor items, solar panels, and corrugated iron sheets.",
+      "Unplug sensitive electronics before lightning approaches."
+    ],
+    "beforeMm": [
+      "အိမ်ပြင်ပရှိ ပစ္စည်းများ၊ ဆိုလာပြားများနှင့် သွပ်မိုးများကို ခိုင်ခံ့အောင် ချည်နှောင်ထားပါ။",
+      "မိုးကြိုးမုန်တိုင်း မရောက်မီ အရေးကြီး လျှပ်စစ်ပစ္စည်းများ၏ ပလပ်ကြိုးများကို ဖြုတ်ထားပါ။"
+    ],
+    "during": [
+      "Stay indoors away from windows, plumbing, and corded electrical appliances.",
+      "If caught outdoors in open fields, avoid isolated tall trees, metal fences, and water."
+    ],
+    "duringMm": [
+      "အိမ်အတွင်း၌သာနေပြီး ပြတင်းပေါက်များ၊ ရေပိုက်များနှင့် လျှပ်စစ်ကြိုးတပ်ပစ္စည်းများမှ ဝေးဝေးနေပါ။",
+      "ကွင်းပြင်တွင် ရောက်ရှိနေပါက တစ်ပင်တည်းရှိသော သစ်ပင်ကြီးများ၊ သံခြံစည်းရိုးများနှင့် ရေပြင်များမှ ဝေးဝေးနေပါ။"
+    ],
+    "after": [
+      "Wait 30 minutes after the last thunder before resuming outdoor activity.",
+      "Report fallen power lines to local electricity offices immediately."
+    ],
+    "afterMm": [
+      "နောက်ဆုံး မိုးခြိမ်းသံကြားပြီး မိနစ် ၃၀ ကြာမှသာ အပြင်ထွက်လှုပ်ရှားပါ။",
+      "ပြတ်ကျနေသော လျှပ်စစ်ကြိုးများကို သက်ဆိုင်ရာ လျှပ်စစ်ဌာနသို့ ချက်ချင်းအကြောင်းကြားပါ။"
+    ],
+    "supplies": [
+      "Flashlight",
+      "Surge protectors",
+      "Emergency radio"
+    ],
+    "suppliesMm": [
+      "ဓာတ်မီး",
+      "ဗို့အားထိန်း ပလပ်ခုံ",
+      "အရေးပေါ် ရေဒီယို"
+    ],
+    "evacuationGuidance": "Seek shelter inside substantial enclosed buildings or metal-topped vehicles—never open huts.",
+    "evacuationGuidanceMm": "အလုံပိတ်ခိုင်ခံ့သော အဆောက်အအုံ သို့မဟုတ် အမိုးပိတ်ကားအတွင်း၌ ခိုလှုံပါ။ ကွင်းပြင်တဲငယ်များတွင် မနေပါနှင့်။",
+    "warnings": "Open agricultural fields and riverboats carry extreme lightning strike risk.",
+    "warningsMm": "လယ်ကွင်းပြင်များနှင့် မြစ်ချောင်းအတွင်းရှိ လှေသင်္ဘောများသည် မိုးကြိုးအန္တရာယ် အလွန်မြင့်မားပါသည်။",
+    "sourceType": "general_educational",
+    "sourceNote": "Standard 30-30 lightning and severe convective storm guidance.",
+    "updatedAt": "2026-11-19T00:00:00.000Z"
+  },
+  {
+    "id": "guide_dangerous_weather",
+    "hazard": "dangerous_weather",
+    "title": "Hail, Gale Winds & Dangerous Weather",
+    "titleMm": "မိုးသီးကြွေကျခြင်း၊ လေဆင်နှာမောင်းနှင့် ဆိုးရွားသော ရာသီဥတု",
+    "before": [
+      "Monitor national meteorological advisories before river travel or highway trips.",
+      "Park vehicles under sturdy cover and reinforce fragile roof panels."
+    ],
+    "beforeMm": [
+      "ရေကြောင်းနှင့် ကားလမ်းခရီး မထွက်မီ မိုးလေဝသသတင်းများကို ကြိုတင်စစ်ဆေးပါ။",
+      "ယာဉ်များကို ခိုင်ခံ့သော အမိုးအောက်တွင် ရပ်နားပြီး အမိုးပြားများကို စစ်ဆေးပါ။"
+    ],
+    "during": [
+      "Take shelter in an interior hallway or lowest floor away from skylights and windows.",
+      "Pull vehicles safely off the road away from billboards and power poles."
+    ],
+    "duringMm": [
+      "အိမ်အတွင်းဘက်ဆုံး စင်္ကြံ သို့မဟုတ် အောက်ထပ်ရှိ ပြတင်းပေါက်ကင်းသော နေရာတွင် ခိုလှုံပါ။",
+      "ကားမောင်းနေပါက ဆိုင်းဘုတ်ကြီးများနှင့် ဓာတ်တိုင်များမှ ဝေးသော လမ်းဘေးတွင် ဘေးကင်းစွာ ရပ်နားပါ။"
+    ],
+    "after": [
+      "Inspect roofs and utility lines safely from the ground before climbing.",
+      "Clear debris carefully while wearing gloves and sturdy footwear."
+    ],
+    "afterMm": [
+      "ခေါင်မိုးနှင့် လျှပ်စစ်ကြိုးများကို မတက်မီ မြေပြင်မှနေ၍ ဘေးကင်းစွာ ဦးစွာစစ်ဆေးပါ။",
+      "အပျက်အစီးများ ရှင်းလင်းရာတွင် လက်အိတ်နှင့် ဖိနပ်အထူ ဝတ်ဆင်ပါ။"
+    ],
+    "supplies": [
+      "Helmet / head protection",
+      "Heavy gloves",
+      "Torchlight",
+      "First-aid kit"
+    ],
+    "suppliesMm": [
+      "ဦးထုပ် / ခေါင်းအကာအကွယ်",
+      "လက်အိတ်အထူ",
+      "ဓာတ်မီး",
+      "ဆေးသေတ္တာ"
+    ],
+    "evacuationGuidance": "Do not cross flooded causeways or sail small boats during gale warnings.",
+    "evacuationGuidanceMm": "လေပြင်းသတိပေးချက် ထုတ်ပြန်ထားစဉ် ရေကျော်လမ်းများကို ဖြတ်ကူးခြင်းနှင့် လှေငယ်ထွက်ခြင်း မပြုပါနှင့်။",
+    "warnings": "Pre-monsoon squalls (April–May) frequently bring sudden localized downbursts and tornadoes.",
+    "warningsMm": "မိုးကြိုကာလ (ဧပြီ-မေ) တွင် ရုတ်တရက် လေပြင်းတိုက်ခတ်ခြင်းနှင့် လေဆင်နှာမောင်းများ ဖြစ်ပေါ်လေ့ရှိပါသည်။",
+    "sourceType": "general_educational",
+    "sourceNote": "General dangerous weather and pre-monsoon squall preparedness.",
+    "updatedAt": "2026-11-19T00:00:00.000Z"
+  },
+  {
+    "id": "guide_chemical",
+    "hazard": "chemical",
+    "title": "Chemical Spill, Smoke & Gas Hazard",
+    "titleMm": "ဓာတုပစ္စည်းယိုစိမ့်မှု၊ အဆိပ်ငွေ့နှင့် မီးခိုးအန္တရာယ်",
+    "before": [
+      "Know industrial or fuel storage facilities near your neighborhood.",
+      "Keep plastic sheeting and duct tape for emergency room sealing (\"shelter in place\")."
+    ],
+    "beforeMm": [
+      "မိမိရပ်ကွက်အနီးရှိ စက်ရုံနှင့် လောင်စာဆီသိုလှောင်ရုံများ၏ တည်နေရာကို သိရှိထားပါ။",
+      "အရေးပေါ် အခန်းလုံအောင်ပိတ်ရန် ပလတ်စတစ်စနှင့် တိပ်ပြားများ ဆောင်ထားပါ။"
+    ],
+    "during": [
+      "If instructed to SHELTER IN PLACE: close all doors/windows, turn off fans/AC, and seal gaps with wet towels.",
+      "If instructed to EVACUATE: move upwind and uphill away from the plume, covering nose/mouth."
+    ],
+    "duringMm": [
+      "အိမ်တွင်း၌သာနေရန် (Shelter-in-Place) ညွှန်ကြားပါက တံခါး/ပြတင်းပေါက်အားလုံးပိတ်ပါ၊ ပန်ကာ/အဲကွန်းပိတ်ပါ၊ ရေစိုပုဝါဖြင့် ဟနေသောနေရာများကို ပိတ်ဆို့ပါ။",
+      "ရွှေ့ပြောင်းရန် ညွှန်ကြားပါက လေတိုက်ရာ ဆန့်ကျင်ဘက် (Upwind) နှင့် ကုန်းမြင့်သို့ နှာခေါင်းအုပ်၍ ထွက်ခွာပါ။"
+    ],
+    "after": [
+      "Remove contaminated outer clothes into a sealed bag and wash skin thoroughly with soap and cool water.",
+      "Do not eat exposed food or drink uncovered water until authorities clear the area."
+    ],
+    "afterMm": [
+      "ဓာတုထိတွေ့နိုင်သော အပြင်အဝတ်အစားများကို ချွတ်၍ အိတ်ဖြင့်ပိတ်သိမ်းပြီး ဆပ်ပြာနှင့် ရေအေးဖြင့် သေချာစွာ ဆေးကြောပါ။",
+      "တာဝန်ရှိသူများက ဘေးကင်းကြောင်း မကြေညာမီ ဖုံးအုပ်မထားသော အစားအစာနှင့် ရေကို မစားသောက်ပါနှင့်။"
+    ],
+    "supplies": [
+      "N95/KN95 masks",
+      "Plastic sheeting & tape",
+      "Bottled water",
+      "Saline eye wash"
+    ],
+    "suppliesMm": [
+      "N95 နှာခေါင်းစည်း",
+      "ပလတ်စတစ်စနှင့် တိပ်",
+      "သောက်ရေသန့်ဘူး",
+      "မျက်စိဆေးရည်"
+    ],
+    "evacuationGuidance": "Follow emergency responders strictly—sometimes staying sealed indoors is safer than driving into a gas plume.",
+    "evacuationGuidanceMm": "ကယ်ဆယ်ရေးအဖွဲ့ ညွှန်ကြားချက်ကို တိကျစွာလိုက်နာပါ။ အဆိပ်ငွေ့ပျံ့နေချိန် အပြင်ထွက်ခြင်းထက် အခန်းလုံအောင်ပိတ်နေခြင်းက ပိုမိုဘေးကင်းတတ်ပါသည်။",
+    "warnings": "Never ignite flames, lighters, or electrical switches if flammable gas or fuel fumes are suspected.",
+    "warningsMm": "လောင်စာဆီ သို့မဟုတ် ဓာတ်ငွေ့အနံ့ရပါက မီးခြစ်ခြစ်ခြင်းနှင့် လျှပ်စစ်ခလုတ်ဖွင့်/ပိတ်ခြင်း လုံးဝမပြုလုပ်ပါနှင့်။",
+    "sourceType": "general_educational",
+    "sourceNote": "General hazardous materials (HAZMAT) shelter-in-place & decontamination protocol.",
+    "updatedAt": "2026-11-19T00:00:00.000Z"
+  }
+]

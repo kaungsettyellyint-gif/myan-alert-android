@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Myan+ Alert</string>
+    <string name="app_subtitle">မြန်မာနိုင်ငံ အရေးပေါ် သတင်းအချက်အလက်နှင့် သတိပေးချက်စနစ်</string>
+    <string name="milestone_m1_tag">Native Android · M1 အခြေခံတည်ဆောက်မှု</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">ပင်မ</string>
+    <string name="nav_alerts">သတိပေး</string>
+    <string name="nav_map">မြေပုံ</string>
+    <string name="nav_safety_id">ကတ်</string>
+    <string name="nav_profile">ကိုယ်ရေး</string>
+
+    <!-- Language & Theme Controls -->
+    <string name="language_label">ဘာသာစကား</string>
+    <string name="language_myanmar">မြန်မာ (မူလဘာသာ)</string>
+    <string name="language_english">English (အင်္ဂလိပ်)</string>
+    <string name="language_short_my">မြန်မာ</string>
+    <string name="language_short_en">EN</string>
+    <string name="theme_label">အသွင်အပြင်</string>
+    <string name="theme_light">ဆင်စွယ်ရောင်</string>
+    <string name="theme_dark">ညအမှောင်</string>
+    <string name="theme_system">စနစ်အတိုင်း</string>
+
+    <!-- Severity Badges -->
+    <string name="severity_critical">အရေးပေါ် အနီရောင်</string>
+    <string name="severity_warning">အဆင့်မြင့် သတိပေးချက်</string>
+    <string name="severity_advisory">တရားဝင် အသိပေးချက်</string>
+    <string name="severity_safe">ဘေးကင်းလုံခြုံ</string>
+
+    <!-- Home Screen -->
+    <string name="home_hero_title">ပြည်သူ့ ဘေးကင်းလုံခြုံရေး ဗဟိုဌာန</string>
+    <string name="home_hero_body">အရေးပေါ်သတိပေးချက်များ၊ မြန်မာ GIS မြေပုံ၊ Alert Navi လမ်းညွှန်စနစ်နှင့် ပြည်သူ့ဘေးကင်းရေး ID ကတ်တို့အတွက် စစ်မှန်သော Kotlin နှင့် Jetpack Compose အခြေခံစနစ် ဖြစ်ပါသည်။</string>
+    <string name="home_typography_title">မြန်မာစာလုံးနှင့် အရောင်ကွဲပြားမှု စစ်ဆေးချက်</string>
+    <string name="home_typography_sample">မြန်မာနိုင်ငံ အရေးပေါ် သတိပေးချက်စနစ် — ပြည်သူ့ဘေးကင်းရေးနှင့် ပါဌ်ဆင့်စာလုံးများ ကြည်လင်ပြတ်သားစွာ ဖတ်ရှုနိုင်ပါသည်။</string>
+    <string name="home_modules_title">Wave 1 Native လုပ်ဆောင်ချက်များ</string>
+    <string name="home_module_directory_title">အရေးပေါ် ဖုန်းနံပါတ်များနှင့် SOS</string>
+    <string name="home_module_directory_desc">တိုက်ရိုက်ဖုန်းခေါ်ဆိုနိုင်သော အရေးပေါ်လမ်းညွှန်နှင့် ဖုန်းလှုပ်ခါ SOS စနစ် (Milestone M5)။</string>
+    <string name="home_module_guides_title">အော့ဖ်လိုင်း ဘေးကင်းရေး လမ်းညွှန်များ</string>
+    <string name="home_module_guides_desc">ငလျင်၊ မုန်တိုင်း၊ ရေကြီးမှု၊ မြေပြိုမှု၊ အပူဒဏ်နှင့် မီးဘေး ကြိုတင်ကာကွယ်ရေး လမ်းညွှန်များ (Milestone M5)။</string>
+
+    <!-- Alerts Placeholder -->
+    <string name="alerts_title">အရေးပေါ် သတိပေးချက် ဗဟိုဌာန</string>
+    <string name="alerts_milestone">Milestone M3 တွင် ချိတ်ဆက်မည်</string>
+    <string name="alerts_desc">တိုက်ရိုက် Firestore Enterprise သတိပေးချက်များ၊ တရားဝင်ကြေညာချက်များ၊ Android FCM ချန်နယ် ၄ ခုနှင့် အရေးပေါ်အချက်ပေးသံစနစ်တို့ကို ဤနေရာတွင် ချိတ်ဆက်ပါမည်။</string>
+
+    <!-- Map & Navi Placeholder -->
+    <string name="map_title">မြန်မာ GIS မြေပုံနှင့် Alert Navi</string>
+    <string name="map_milestone">Milestone M4 တွင် ချိတ်ဆက်မည်</string>
+    <string name="map_desc">MapLibre မြေပုံစနစ်၊ ဘေးအန္တရာယ်ဇုန်များ၊ ကယ်ဆယ်ရေးစခန်းများ၊ GPS တည်နေရာ၊ Valhalla ဘေးကင်းလမ်းကြောင်းညွှန်နှင့် လမ်းအခြေအနေသတင်းများကို ဤနေရာတွင် ချိတ်ဆက်ပါမည်။</string>
+
+    <!-- Safety ID Placeholder -->
+    <string name="safety_id_title">ပြည်သူ့ ဘေးကင်းရေး ID ကတ်</string>
+    <string name="safety_id_milestone">Milestone M5 တွင် ချိတ်ဆက်မည်</string>
+    <string name="safety_id_desc">အော့ဖ်လိုင်းအသုံးပြုနိုင်သော ကျန်းမာရေးနှင့် အရေးပေါ်ဆက်သွယ်ရန်ကတ်၊ ကိုယ်ရေးလုံခြုံသော QR ထုတ်ပေးခြင်းနှင့် CameraX/ML Kit QR စကန်စနစ်တို့ကို ဤနေရာတွင် ချိတ်ဆက်ပါမည်။</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">ကိုယ်ရေးအချက်အလက်နှင့် ဆက်တင်များ</string>
+    <string name="profile_subtitle">မြန်မာ (မူလဘာသာ) နှင့် English ဘာသာစကား ပြောင်းလဲခြင်း၊ ဆင်စွယ်ရောင်နှင့် ညအမှောင် အသွင်အပြင်များကို ချက်ချင်းစမ်းသပ်နိုင်ပါသည်။</string>
+    <string name="profile_auth_title">Google အကောင့်ဝင်ရောက်မှုနှင့် ချိတ်ဆက်မှု</string>
+    <string name="profile_auth_milestone">Milestone M2 နှင့် Phase 4 တွင် ချိတ်ဆက်မည်</string>
+    <string name="profile_auth_desc">Android Credential Manager ဖြင့် Google Sign-In ဝင်ရောက်ကာ လက်ရှိ Myan+ Alert Firebase အကောင့်နှင့် တည်နေရာဆက်တင်များကို ဆက်လက်အသုံးပြုနိုင်ပါမည်။</string>
+    <string name="profile_device_title">မျက်နှာပြင်နှင့် Edge-to-Edge စနစ်</string>
+    <string name="profile_device_body">Samsung Galaxy S25 Ultra နှင့် Android 15 (API 35) အတွက် Noto Sans Myanmar စာလုံးအချိုးအစားနှင့် Edge-to-Edge စနစ်ကို ပြင်ဆင်ထားပါသည်။</string>
+</resources>

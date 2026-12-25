@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Myan+ Alert</string>
+    <string name="app_subtitle">Myanmar Emergency Information &amp; Alert System</string>
+    <string name="milestone_m1_tag">Native Android · M1 Foundation</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_alerts">Alerts</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_safety_id">Safety ID</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Language & Theme Controls -->
+    <string name="language_label">Language</string>
+    <string name="language_myanmar">မြန်မာ (Burmese)</string>
+    <string name="language_english">English</string>
+    <string name="language_short_my">မြန်မာ</string>
+    <string name="language_short_en">EN</string>
+    <string name="theme_label">Appearance</string>
+    <string name="theme_light">Warm Ivory</string>
+    <string name="theme_dark">Obsidian</string>
+    <string name="theme_system">System</string>
+
+    <!-- Severity Badges -->
+    <string name="severity_critical">Critical Emergency</string>
+    <string name="severity_warning">Warning Alert</string>
+    <string name="severity_advisory">Official Advisory</string>
+    <string name="severity_safe">All Clear</string>
+
+    <!-- Home Screen -->
+    <string name="home_hero_title">Myanmar Citizen Safety Hub</string>
+    <string name="home_hero_body">Native Kotlin &amp; Jetpack Compose foundation ready for live emergency alerts, Myanmar GIS mapping, Alert Navi routing, and Citizen Safety ID Pass.</string>
+    <string name="home_typography_title">Myanmar Typography &amp; Contrast Check</string>
+    <string name="home_typography_sample">မြန်မာနိုင်ငံ အရေးပေါ် သတိပေးချက်စနစ် — ပြည်သူ့ဘေးကင်းရေးနှင့် ပါဌ်ဆင့်စာလုံးများ ကြည်လင်ပြတ်သားစွာ ဖတ်ရှုနိုင်ပါသည်။</string>
+    <string name="home_modules_title">Wave 1 Native Modules</string>
+    <string name="home_module_directory_title">Emergency Directory &amp; SOS</string>
+    <string name="home_module_directory_desc">Direct native dialer hotlines and shake-to-SOS safety controls (Milestone M5).</string>
+    <string name="home_module_guides_title">Offline Safety Guides</string>
+    <string name="home_module_guides_desc">Earthquake, cyclone, flood, landslide, heat, and fire preparedness guides (Milestone M5).</string>
+
+    <!-- Alerts Placeholder -->
+    <string name="alerts_title">Emergency Alert Center</string>
+    <string name="alerts_milestone">Scheduled for Milestone M3</string>
+    <string name="alerts_desc">Live Firestore Enterprise alert stream, official announcements, 4 native Android FCM notification channels, and full-screen critical alarm handling will connect here.</string>
+
+    <!-- Map & Navi Placeholder -->
+    <string name="map_title">Myanmar GIS Map &amp; Alert Navi</string>
+    <string name="map_milestone">Scheduled for Milestone M4</string>
+    <string name="map_desc">Native MapLibre vector map, live hazard polygons, emergency shelters, Fused GPS location, Valhalla safe evacuation routing, and road/traffic reports will connect here.</string>
+
+    <!-- Safety ID Placeholder -->
+    <string name="safety_id_title">Citizen Safety ID Pass</string>
+    <string name="safety_id_milestone">Scheduled for Milestone M5</string>
+    <string name="safety_id_desc">Offline-cached emergency medical and contact pass with privacy-safe revocable QR token generation and native CameraX/ML Kit QR scanning will connect here.</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">Citizen Profile &amp; Preferences</string>
+    <string name="profile_subtitle">Switch app language between Burmese (default) and English or preview Warm Ivory Light and Obsidian Dark themes.</string>
+    <string name="profile_auth_title">Google Sign-In &amp; Sync</string>
+    <string name="profile_auth_milestone">Scheduled for Milestone M2 &amp; Phase 4</string>
+    <string name="profile_auth_desc">Native Android Credential Manager Google Sign-In will preserve your existing Myan+ Alert Firebase account and location preferences.</string>
+    <string name="profile_device_title">Display &amp; Edge-to-Edge Status</string>
+    <string name="profile_device_body">Android 15 (API 35) edge-to-edge layout active with Noto Sans Myanmar font metrics tuned for Samsung Galaxy S25 Ultra.</string>
+</resources>
